@@ -1,0 +1,15 @@
+# ビルド結果
+bin/
+obj/
+
+# Visual Studio 設定
+.vs/
+*.user
+*.suo
+
+# 開発環境の設定ファイル（機密情報が含まれる可能性）
+appsettings.Development.json
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
